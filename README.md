@@ -46,4 +46,4 @@ git clone https://github.com/yourusername/handwriting-alzheimers-detection
 pip install scikit-learn pandas seaborn matplotlib graphviz jupyter
 ```
 3. Add the DARWIN dataset CSV to the project directory
-4. Run notebooks
+4. Run notebooks!
